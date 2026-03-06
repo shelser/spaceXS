@@ -1,0 +1,8 @@
+:root {
+--bs-body-color: #FFFFFF;
+--bs-body-bg: #010001;
+}
+
+.center {
+  text-align: center;
+}
